@@ -1,0 +1,41 @@
+{% extends "admin/base.html" %}
+
+{% block title %}{{ title }} | Padaria Rosa Doce{% endblock %}
+
+{% block branding %}
+<div id="site-name">
+    <a href="{% url 'admin:index' %}" style="color: #ffffff; font-weight: bold;">
+        🥐 Padaria Rosa Doce — Gestão da Diretoria
+    </a>
+</div>
+{% endblock %}
+
+{% block extrastyle %}
+<style>
+    :root {
+        --primary: #d63384;
+        --secondary: #ad1457;
+        --accent: #fce4ec;
+        --primary-fg: #ffffff;
+        --body-bg: #fff5f8;
+        --body-fg: #4a2c36;
+        --darkened-bg: #fce4ec;
+        --selected-row: #f8bbd0;
+        --link-fg: #c22572;
+        --link-hover-color: #880e4f;
+        --button-bg: #d63384;
+        --button-hover-bg: #ad1457;
+        --default-button-bg: #c22572;
+        --default-button-hover-bg: #880e4f;
+        --breadcrumbs-bg: #e85d9e;
+    }
+    #header {
+        background: linear-gradient(135deg, #d63384, #e85d9e) !important;
+        color: #ffffff !important;
+    }
+    .module h2, .module caption, .inline-group h2 {
+        background: #c22572 !important;
+        color: #ffffff !important;
+    }
+</style>
+{% endblock %}
